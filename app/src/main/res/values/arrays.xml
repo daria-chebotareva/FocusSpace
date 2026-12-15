@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><resources><string-array name="task_filters"><item>Все</item><item>Активные</item><item>Готово</item></string-array><string-array name="task_sort"><item>Приоритет / срок</item><item>Сначала новые</item></string-array><string-array name="timer_durations"><item>15 минут</item><item>25 минут</item><item>45 минут</item></string-array></resources>

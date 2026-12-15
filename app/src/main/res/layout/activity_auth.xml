@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" tools:context=".MainActivity" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/canvas" android:fillViewport="true">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:padding="24dp">
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Focus Space" android:textColor="@color/navy" android:textSize="34sp" android:textStyle="bold" />
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Твоё пространство продуктивности" android:textColor="@color/muted" android:layout_marginBottom="24dp" />
+  <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="24dp" app:cardElevation="2dp">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <TextView android:id="@+id/tvAuthTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Создать аккаунт" android:textSize="22sp" android:textStyle="bold" android:layout_marginBottom="14dp" />
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Email"><com.google.android.material.textfield.TextInputEditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" /></com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Пароль (от 8 символов)" app:passwordToggleEnabled="true"><com.google.android.material.textfield.TextInputEditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" /></com.google.android.material.textfield.TextInputLayout>
+    <TextView android:id="@+id/tvAuthError" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/academic_red" android:visibility="gone" android:paddingTop="8dp" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnAuth" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Зарегистрироваться" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnSwitchAuth" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Уже есть аккаунт? Войти" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="При первом запуске создай аккаунт. Затем входи с теми же email и паролем. Данные хранятся на этом устройстве." android:textColor="@color/muted" android:textSize="11sp" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnResetLocalAccount" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Сбросить старый аккаунт" android:visibility="gone" />
+   </LinearLayout>
+  </com.google.android.material.card.MaterialCardView>
+ </LinearLayout>
+</ScrollView>

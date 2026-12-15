@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="18dp">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+  <TextView android:id="@+id/tvGoalTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Название цели" android:textColor="@color/navy" android:textSize="17sp" android:textStyle="bold"/>
+  <ProgressBar android:id="@+id/progressGoal" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="8dp" android:max="5" android:progress="2" android:layout_marginTop="10dp"/>
+  <TextView android:id="@+id/tvGoalProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2 из 5 шагов" android:textColor="@color/muted" android:layout_marginTop="6dp"/>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+   <com.google.android.material.button.MaterialButton android:id="@+id/btnAdvanceGoal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="+ Шаг"/>
+   <com.google.android.material.button.MaterialButton android:id="@+id/btnDeleteGoal" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Удалить"/>
+  </LinearLayout>
+ </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

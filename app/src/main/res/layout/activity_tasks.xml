@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/canvas"><ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:background="@color/canvas">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/tvPageTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Мои задачи" android:textColor="@color/navy" android:textSize="27sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvPageSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_marginBottom="18dp" android:text="Планируй дела и отмечай прогресс." android:textColor="@color/muted" android:textSize="14sp" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Поиск задач"><com.google.android.material.textfield.TextInputEditText android:id="@+id/etSearchTasks" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" /></com.google.android.material.textfield.TextInputLayout>
+        <Spinner android:id="@+id/spFilter" android:layout_width="match_parent" android:layout_height="48dp" android:entries="@array/task_filters" />
+        <Spinner android:id="@+id/spSort" android:layout_width="match_parent" android:layout_height="48dp" android:entries="@array/task_sort" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnAddTask" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Добавить задачу" />
+        <LinearLayout android:id="@+id/containerTasks" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />        </LinearLayout>
+</ScrollView><include layout="@layout/view_bottom_nav" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" />
+    </LinearLayout>
